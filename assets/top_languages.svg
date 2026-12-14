@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 175" width="100%" height="175">
+  <defs>
+    <linearGradient id="accent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="175" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="560" height="4" rx="2" fill="url(#accent2)"/>
+
+  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#34d399">Top Languages (Original Public Repos)</text>
+
+  <!-- Stacked bar: total width 512 (85.9% = 440, 10.4% = 53, 3.7% = 19) -->
+  <rect x="24" y="54" width="440" height="16" rx="4" fill="#38bdf8"/>
+  <rect x="466" y="54" width="52" height="16" rx="3" fill="#f59e0b"/>
+  <rect x="520" y="54" width="16" height="16" rx="3" fill="#10b981"/>
+
+  <circle cx="32" cy="96" r="6" fill="#38bdf8"/>
+  <text x="46" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Python</text>
+  <text x="536" y="100" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#38bdf8">85.9%</text>
+
+  <circle cx="32" cy="124" r="6" fill="#f59e0b"/>
+  <text x="46" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Jupyter Notebook</text>
+  <text x="536" y="128" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fbbf24">10.4%</text>
+
+  <circle cx="32" cy="152" r="6" fill="#10b981"/>
+  <text x="46" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">HTML / Three.js WebGL</text>
+  <text x="536" y="156" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#34d399">3.7%</text>
+</svg>
