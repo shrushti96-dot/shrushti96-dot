@@ -3,10 +3,18 @@
 </div>
 
 ### 🚀 What I do
-- 🤖 **AI & Predictive Maintenance** — Build Scikit-Learn pipelines (`RandomForest`, `IsolationForest`) with calibrated risk scoring & explainable attribution
-- 🛡️ **Cybersecurity & Log Forensics** — Engineer tamper-evident SIEM tools combining SHA-256 verification with behavioral anomaly detection
-- 📊 **Data Engineering & Analytics** — Design schema-validated ETL workflows, data-quality auditing, and interactive Plotly & Streamlit dashboards
-- 🌐 **IoT & Edge Intelligence** — Prototype connected supply-chain tracking, 3D WebGL digital twins, and privacy-first local AI assistants
+- 🤖 **AI, LLMs & Edge Computer Vision** — Build Generative AI, RAG, Agentic AI, and real-time vision systems (`YOLOv11`, `Ollama`, `Scikit-Learn`, `TensorFlow`) for edge devices
+- 🛡️ **Cybersecurity & Log Forensics** — Engineer tamper-evident SIEM pipelines pairing SHA-256 verification with behavioral anomaly detection
+- 📊 **Data Engineering & BI Analytics** — Design schema-validated ETL pipelines, data-quality auditing, and interactive dashboards (`Plotly`, `Streamlit`, `Power BI`, `Tableau`)
+- 🌐 **Full-Stack & Embedded IoT** — Develop backend APIs (`FastAPI`, `Django`, `Flask`) with `PostgreSQL`/`Supabase`/`MongoDB` and embedded hardware prototypes (`Raspberry Pi`, `Jetson Orin Nano`, `ESP32-CAM`)
+
+---
+
+### 🏅 Highlights
+- 📄 **IEEE ICICIS 2026 Research Paper** — Published on [IEEE Xplore (Doc 11780807)](https://ieeexplore.ieee.org/document/11780807): *"AI-Based Log investigation and Cyber threat detection system for early attack detection"*
+- 🏆 **Competitions & Awards** — **2nd Prize Winner** at INNOVATEX 2.0 (IEEE EMBS Pune) & **Grand Finalist** at TSM-TECHNOVA 2026 National AI Challenge
+- 💼 **Internships** — **CRiEYA (MIT-ADT University)** (AI Smart Glasses on Raspberry Pi + YOLOv11) & **Rudra Nursery** (Backend Software Engineer — Django & PostgreSQL APIs)
+- 🎓 **MIT-ADT University, Pune** — B.Tech Computer Engineering (AI & Edge Computing, 2023–2026, CGPA `8.7/10`) · **15 Verified Coursera Credentials** (AWS, Duke, IBM, Microsoft, Edge Impulse)
 
 ---
 
@@ -83,22 +91,53 @@
 
 ### 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+**AI, Generative AI, LLMs & MLOps**  
+![Generative AI](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=flat)
+![LLMs & VLMs](https://img.shields.io/badge/LLMs%20%26%20VLMs-6366F1?style=flat)
+![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-0EA5E9?style=flat)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-EC4899?style=flat)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![YOLOv11](https://img.shields.io/badge/YOLOv11-00FFFF?style=flat&logo=yolo&logoColor=black)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Edge Impulse](https://img.shields.io/badge/Edge%20Impulse-00D1B2?style=flat)
+
+**Languages, Backend & Frontend**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
+
+**Databases, Cloud, BI & Edge Hardware**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Azure ML](https://img.shields.io/badge/Azure%20ML-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
-![Azure ML](https://img.shields.io/badge/Azure%20ML-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/Jetson%20Orin%20Nano-76B900?style=flat&logo=nvidia&logoColor=white)
+![ESP32-CAM](https://img.shields.io/badge/ESP32--CAM-E7352C?style=flat&logo=espressif&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 
 ---
 
 ### 📬 Find me
-💻 [GitHub](https://github.com/shrushti96-dot) &nbsp;·&nbsp; 📧 [shindeshrushti96@gmail.com](mailto:shindeshrushti96@gmail.com)
+🌐 [shrushtishinde.dev](https://shrushtishinde.dev) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/shrushti-shinde-0bb12a356/) &nbsp;·&nbsp; 💻 [GitHub](https://github.com/shrushti96-dot) &nbsp;·&nbsp; 📧 [shindeshrushti96@gmail.com](mailto:shindeshrushti96@gmail.com)
