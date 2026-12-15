@@ -81,21 +81,6 @@
 
 ---
 
-### 📊 GitHub Analytics & Language Footprint
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/stats_overview.svg" alt="Engineering Snapshot" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/top_languages.svg" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
